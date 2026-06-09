@@ -1,6 +1,6 @@
-# Raolu Chengjing
+# 绕路成径
 
-Raolu Chengjing, or **绕路成径**, is a Codex skill for turning agent fallbacks
+Raolu Chengjing is a Codex skill for turning agent fallbacks
 into capability decisions.
 
 When an agent wants to use a tool, dependency, workflow, or runtime path but has
