@@ -1,0 +1,7 @@
+interface:
+  display_name: "绕路成径"
+  short_description: "Turn agent fallbacks into capability decisions"
+  default_prompt: "Use $raolu-chengjing to audit this agent trace and decide whether the fallback should become a durable capability improvement."
+
+policy:
+  allow_implicit_invocation: true
